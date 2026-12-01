@@ -1,6 +1,6 @@
 cask "macfan" do
-  version "0.5.0"
-  sha256 "032e0e841848f5ea4123b2d0124dcc15db8e36f8dbe83b6cf5a49b65097f7eb7"
+  version "0.6.0"
+  sha256 "824a8f9db6160e88a45cefdbc396de501d96b427f46037914773a8124e07ba4d"
 
   url "https://github.com/alvinmr/macfan/releases/download/v#{version}/MacFan-v#{version}-macOS.dmg"
   name "MacFan"
